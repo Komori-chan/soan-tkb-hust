@@ -1,0 +1,78 @@
+/* Match statistics cards and charts to the timetable page's soft palette. */
+#ie4 #n023 .chart {
+  height: auto !important;
+  min-height: 400px;
+  align-items: stretch;
+  margin: 0 0 32px;
+  padding: 18px;
+  border: 1px solid #e2eae4;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(38, 56, 47, .06);
+}
+#ie4 #n023 .chart .left .ylabel { color: #627368 !important; }
+#ie4 #n023 .chart .right { min-width: 0; }
+#ie4 #n023 .chart .right .title {
+  color: #3d5546 !important;
+  font-weight: 800;
+}
+#ie4 #n023 .chart .right .main-chart {
+  flex: 1 1 auto;
+  min-height: 320px;
+  border: 1px solid #dce7df !important;
+  border-radius: 16px;
+  background: #fbfcfb;
+}
+#ie4 #n023 .chart .right .main-chart .l378 {
+  overflow: hidden;
+  border-right: 1px solid #edf1ee;
+  border-left: 1px solid #edf1ee;
+  border-radius: 10px 10px 0 0;
+}
+#ie4 #n023 .chart .right .main-chart .l378 .val-visualize {
+  border-radius: 6px 6px 0 0;
+  color: #3d5546;
+}
+#ie4 #n023 .chart .right .main-chart .explain {
+  border: 1px solid #dce7df;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(38, 56, 47, .08);
+}
+#ie4 #n023 .chart .right .main-chart .explain .line { color: #3d5546; }
+#ie4 #n023 .chart .right .main-chart .explain .line .color { border-radius: 4px; }
+#ie4 #n023 .chart .right .column-explain .l378,
+#ie4 #n023 .chart .right .xlabel { color: #52665a; }
+#ie4 #kac2 .g86,
+#ie4 #kac2 .q64,
+#ie4 #kac2 .b51 {
+  border-radius: 16px;
+}
+#ie4 #kac2 .m64 input,
+#ie4 #kac2 button,
+#ie4 #kac2 select { border-radius: 10px; }
+#ie4 #kac2 .b51 .m6,
+#ie4 #kac2 .b51 .q64 .b61 { border-radius: 10px; }
+#ie4 #kac2 .g86 .b5:has(input:checked) {
+  background: #c0f3d0 !important;
+  border-color: #a8d9b7 !important;
+  color: #345e47 !important;
+}
+#ie4 #kac2 .g86 .b5 input { accent-color: #496653; }
+#ie4 .g06 a {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 14px;
+  border: 1px solid #d7e2da;
+  border-radius: 12px;
+  color: #fff !important;
+  background: linear-gradient(135deg, #7189bd, #849ac5);
+  box-shadow: 0 3px 9px rgba(38, 56, 47, .12);
+  font-weight: 700;
+  text-decoration: none;
+}
+#ie4 .g06 a:hover { background: linear-gradient(135deg, #6279aa, #748bb6); }
+
+@media (max-width: 640px) {
+  #ie4 #n023 .chart { padding: 12px; }
+  #ie4 #n023 .chart .right .main-chart { min-height: 260px; }
+}
