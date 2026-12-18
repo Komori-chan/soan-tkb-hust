@@ -6,7 +6,7 @@ Web hỗ trợ sinh viên Đại học Bách khoa Hà Nội tìm và lựa chọ
 
 - Tải tệp Excel thời khóa biểu, tìm và thêm học phần theo mã hoặc tên.
 - Chọn chương trình đào tạo, thiết lập các buổi nghỉ và tìm các cách xếp lịch không trùng giờ.
-- Sắp xếp kết quả theo tiêu chí và chuyển trực tiếp đến trang mong muốn.
+- Sắp xếp kết quả theo tiêu chí.
 - Xem lịch sử học phần gần đây và thêm lại các môn đã chọn.
 - Tùy chỉnh thông tin hiển thị trên bảng kết quả, bao gồm phòng học và tuần học.
 - Xem thống kê mở lớp theo các kỳ học tại trang thống kê.
@@ -21,6 +21,7 @@ Dự án được mình clone từ [https://github.com/hungitb/tkb-hust](https:/
   - Hai lớp có thời gian nghỉ dưới 30 phút phải cách nhau tối đa 2 cạnh.
   - Các lớp cùng ngày có thời gian nghỉ dài hơn phải thuộc cùng khu C, D, B1 hoặc TC.
 - Chọn ảnh nền từ máy, căn vùng ảnh để cắt làm background cho bảng kết quả.
+- Có thể nhập số thứ tự cách xếp muốn chuyển đến trong phạm vi số cách xếp tìm được.
 - Thêm tính năng xuất cách xếp môn về máy dưới dạng PNG.
 
 ## Lưu ý
