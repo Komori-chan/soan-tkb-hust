@@ -70,7 +70,7 @@
       for (let k=1;k<sequence.length;k++) if (sequence[k][1]!==sequence[k-1][1]) switches++;
       if (switches>=2) alternatingDays.add(a.day);
     }
-    total += alternatingDays.size;
+    total += alternatingDays.size * 3;
     for (const week of weeks) {
       const days = new Map();
       for (const s of sessions) {
@@ -80,6 +80,8 @@
       }
       for (const lessons of days.values()) {
         lessons.sort((a,b) => a.start-b.start);
+        if (lessons[0].start === 405) total--;
+        if (lessons[lessons.length-1].end === 1050) total--;
         const first=building(lessons[0].location), last=building(lessons[lessons.length-1].location);
         if (first && last && zone(first) === zone(last)) total++;
         for (let i=1;i<lessons.length;i++) {
