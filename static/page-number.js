@@ -1,4 +1,23 @@
 (() => {
+  let displayed = 0, target = 0, frame = 0, previous = 0;
+  function animateProgress(time) {
+    const elapsed = previous ? Math.min(50, time - previous) : 16;
+    previous = time;
+    displayed += (target - displayed) * (1 - Math.exp(-elapsed / 140));
+    if (target - displayed < .01) displayed = target;
+    document.querySelectorAll(".live-progress").forEach(node => {
+      node.textContent = "• Tiến độ: " + displayed.toFixed(1) + "%";
+    });
+    if (displayed < target) frame = requestAnimationFrame(animateProgress);
+    else { frame = 0; previous = 0; }
+  }
+  window.smoothScheduleProgress = value => {
+    const next = Math.max(0, Math.min(100, Number(value) || 0));
+    if (next < target) displayed = 0;
+    target = next;
+    if (!frame) frame = requestAnimationFrame(animateProgress);
+    return displayed.toFixed(1);
+  };
   const limit = 4;
   function shorten(input) {
     const value = input.value;
